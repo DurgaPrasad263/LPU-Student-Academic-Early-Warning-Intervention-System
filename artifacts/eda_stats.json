@@ -1,0 +1,348 @@
+{
+  "class_distribution": {
+    "counts": {
+      "Low": 2789,
+      "Medium": 955,
+      "High": 716
+    },
+    "percentages": {
+      "Low": 62.53,
+      "Medium": 21.41,
+      "High": 16.05
+    }
+  },
+  "department_risk": {
+    "B.A. LL.B. (Hons)": {
+      "High": 40,
+      "Low": 131,
+      "Medium": 54
+    },
+    "B.Sc. (Hons) Agriculture": {
+      "High": 40,
+      "Low": 124,
+      "Medium": 33
+    },
+    "B.Sc. Food Technology": {
+      "High": 21,
+      "Low": 55,
+      "Medium": 20
+    },
+    "B.Sc. Microbiology": {
+      "High": 15,
+      "Low": 35,
+      "Medium": 21
+    },
+    "B.Tech Automobile Engineering": {
+      "High": 35,
+      "Low": 74,
+      "Medium": 33
+    },
+    "B.Tech Biotechnology": {
+      "High": 23,
+      "Low": 62,
+      "Medium": 31
+    },
+    "B.Tech CSE (AI & Data Science)": {
+      "High": 60,
+      "Low": 296,
+      "Medium": 101
+    },
+    "B.Tech CSE (Cloud Computing)": {
+      "High": 28,
+      "Low": 183,
+      "Medium": 69
+    },
+    "B.Tech CSE (Core)": {
+      "High": 103,
+      "Low": 426,
+      "Medium": 125
+    },
+    "B.Tech CSE (Cyber Security)": {
+      "High": 45,
+      "Low": 161,
+      "Medium": 70
+    },
+    "B.Tech CSE (Full Stack Web)": {
+      "High": 25,
+      "Low": 117,
+      "Medium": 31
+    },
+    "B.Tech Mechanical Engineering": {
+      "High": 60,
+      "Low": 135,
+      "Medium": 63
+    },
+    "B.Tech Mechatronics & Automation": {
+      "High": 41,
+      "Low": 97,
+      "Medium": 32
+    },
+    "B.Tech Robotics & AI": {
+      "High": 19,
+      "Low": 69,
+      "Medium": 22
+    },
+    "BBA (Digital Marketing)": {
+      "High": 18,
+      "Low": 113,
+      "Medium": 42
+    },
+    "BBA (Financial Analytics)": {
+      "High": 29,
+      "Low": 165,
+      "Medium": 44
+    },
+    "BBA (General Management)": {
+      "High": 38,
+      "Low": 206,
+      "Medium": 56
+    },
+    "BBA LL.B. (Hons)": {
+      "High": 25,
+      "Low": 102,
+      "Medium": 33
+    },
+    "LL.B. (Core Law)": {
+      "High": 21,
+      "Low": 58,
+      "Medium": 22
+    },
+    "LL.M. (Corporate Law)": {
+      "High": 8,
+      "Low": 33,
+      "Medium": 13
+    },
+    "MBA (Integrated Business)": {
+      "High": 22,
+      "Low": 147,
+      "Medium": 40
+    }
+  },
+  "numerical_summary": {
+    "Attendance_Pct": {
+      "count": 4337.0,
+      "mean": 75.82,
+      "std": 11.17,
+      "min": 35.0,
+      "25%": 68.2,
+      "50%": 76.0,
+      "75%": 83.6,
+      "max": 100.0
+    },
+    "CA1_Marks": {
+      "count": 4460.0,
+      "mean": 61.71,
+      "std": 21.17,
+      "min": 12.0,
+      "25%": 47.3,
+      "50%": 61.8,
+      "75%": 76.9,
+      "max": 105.0
+    },
+    "CA2_Marks": {
+      "count": 4326.0,
+      "mean": 62.55,
+      "std": 21.76,
+      "min": 10.0,
+      "25%": 47.42,
+      "50%": 62.7,
+      "75%": 78.57,
+      "max": 100.0
+    },
+    "CA3_Marks": {
+      "count": 4460.0,
+      "mean": 61.19,
+      "std": 22.41,
+      "min": 8.0,
+      "25%": 45.2,
+      "50%": 61.4,
+      "75%": 77.3,
+      "max": 100.0
+    },
+    "MidTerm_Marks": {
+      "count": 4341.0,
+      "mean": 56.41,
+      "std": 23.21,
+      "min": 10.0,
+      "25%": 39.7,
+      "50%": 56.2,
+      "75%": 73.4,
+      "max": 105.0
+    },
+    "Prev_Sem_CGPA": {
+      "count": 4312.0,
+      "mean": 7.12,
+      "std": 1.45,
+      "min": 3.8,
+      "25%": 6.11,
+      "50%": 7.11,
+      "75%": 8.15,
+      "max": 9.95
+    },
+    "Assignment_Submission_Rate": {
+      "count": 4313.0,
+      "mean": 74.81,
+      "std": 14.0,
+      "min": 20.5,
+      "25%": 65.3,
+      "50%": 75.0,
+      "75%": 85.0,
+      "max": 100.0
+    },
+    "Active_Backlogs": {
+      "count": 4460.0,
+      "mean": 0.39,
+      "std": 0.85,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 5.0
+    },
+    "Participation_Score": {
+      "count": 4460.0,
+      "mean": 6.0,
+      "std": 1.82,
+      "min": 1.0,
+      "25%": 4.8,
+      "50%": 6.0,
+      "75%": 7.2,
+      "max": 10.0
+    }
+  },
+  "correlation_matrix": {
+    "Attendance_Pct": {
+      "Attendance_Pct": 1.0,
+      "CA1_Marks": 0.698,
+      "CA2_Marks": 0.73,
+      "CA3_Marks": 0.725,
+      "MidTerm_Marks": 0.698,
+      "Prev_Sem_CGPA": 0.675,
+      "Assignment_Submission_Rate": 0.788,
+      "Active_Backlogs": 0.007,
+      "Participation_Score": 0.666
+    },
+    "CA1_Marks": {
+      "Attendance_Pct": 0.698,
+      "CA1_Marks": 1.0,
+      "CA2_Marks": 0.91,
+      "CA3_Marks": 0.897,
+      "MidTerm_Marks": 0.911,
+      "Prev_Sem_CGPA": 0.836,
+      "Assignment_Submission_Rate": 0.703,
+      "Active_Backlogs": 0.003,
+      "Participation_Score": 0.589
+    },
+    "CA2_Marks": {
+      "Attendance_Pct": 0.73,
+      "CA1_Marks": 0.91,
+      "CA2_Marks": 1.0,
+      "CA3_Marks": 0.904,
+      "MidTerm_Marks": 0.908,
+      "Prev_Sem_CGPA": 0.84,
+      "Assignment_Submission_Rate": 0.723,
+      "Active_Backlogs": 0.008,
+      "Participation_Score": 0.607
+    },
+    "CA3_Marks": {
+      "Attendance_Pct": 0.725,
+      "CA1_Marks": 0.897,
+      "CA2_Marks": 0.904,
+      "CA3_Marks": 1.0,
+      "MidTerm_Marks": 0.877,
+      "Prev_Sem_CGPA": 0.827,
+      "Assignment_Submission_Rate": 0.714,
+      "Active_Backlogs": -0.004,
+      "Participation_Score": 0.601
+    },
+    "MidTerm_Marks": {
+      "Attendance_Pct": 0.698,
+      "CA1_Marks": 0.911,
+      "CA2_Marks": 0.908,
+      "CA3_Marks": 0.877,
+      "MidTerm_Marks": 1.0,
+      "Prev_Sem_CGPA": 0.849,
+      "Assignment_Submission_Rate": 0.701,
+      "Active_Backlogs": 0.014,
+      "Participation_Score": 0.591
+    },
+    "Prev_Sem_CGPA": {
+      "Attendance_Pct": 0.675,
+      "CA1_Marks": 0.836,
+      "CA2_Marks": 0.84,
+      "CA3_Marks": 0.827,
+      "MidTerm_Marks": 0.849,
+      "Prev_Sem_CGPA": 1.0,
+      "Assignment_Submission_Rate": 0.684,
+      "Active_Backlogs": 0.017,
+      "Participation_Score": 0.575
+    },
+    "Assignment_Submission_Rate": {
+      "Attendance_Pct": 0.788,
+      "CA1_Marks": 0.703,
+      "CA2_Marks": 0.723,
+      "CA3_Marks": 0.714,
+      "MidTerm_Marks": 0.701,
+      "Prev_Sem_CGPA": 0.684,
+      "Assignment_Submission_Rate": 1.0,
+      "Active_Backlogs": 0.011,
+      "Participation_Score": 0.686
+    },
+    "Active_Backlogs": {
+      "Attendance_Pct": 0.007,
+      "CA1_Marks": 0.003,
+      "CA2_Marks": 0.008,
+      "CA3_Marks": -0.004,
+      "MidTerm_Marks": 0.014,
+      "Prev_Sem_CGPA": 0.017,
+      "Assignment_Submission_Rate": 0.011,
+      "Active_Backlogs": 1.0,
+      "Participation_Score": 0.007
+    },
+    "Participation_Score": {
+      "Attendance_Pct": 0.666,
+      "CA1_Marks": 0.589,
+      "CA2_Marks": 0.607,
+      "CA3_Marks": 0.601,
+      "MidTerm_Marks": 0.591,
+      "Prev_Sem_CGPA": 0.575,
+      "Assignment_Submission_Rate": 0.686,
+      "Active_Backlogs": 0.007,
+      "Participation_Score": 1.0
+    }
+  },
+  "attendance_by_risk": {
+    "High": {
+      "mean": 61.78,
+      "median": 62.2,
+      "std": 7.45
+    },
+    "Low": {
+      "mean": 81.53,
+      "median": 81.2,
+      "std": 8.64
+    },
+    "Medium": {
+      "mean": 69.77,
+      "median": 69.75,
+      "std": 6.58
+    }
+  },
+  "cgpa_by_risk": {
+    "High": {
+      "mean": 5.21,
+      "median": 5.21,
+      "std": 0.88
+    },
+    "Low": {
+      "mean": 7.89,
+      "median": 7.84,
+      "std": 1.09
+    },
+    "Medium": {
+      "mean": 6.28,
+      "median": 6.31,
+      "std": 0.8
+    }
+  }
+}

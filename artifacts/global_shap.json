@@ -1,0 +1,177 @@
+[
+  {
+    "Feature": "CA_Average",
+    "Global_Importance": 0.5307204127311707,
+    "High_Risk_Importance": 0.5037616491317749
+  },
+  {
+    "Feature": "Attendance_Pct",
+    "Global_Importance": 0.40136706829071045,
+    "High_Risk_Importance": 0.43010643124580383
+  },
+  {
+    "Feature": "Prev_Sem_CGPA",
+    "Global_Importance": 0.2710278332233429,
+    "High_Risk_Importance": 0.4042336940765381
+  },
+  {
+    "Feature": "MidTerm_Marks",
+    "Global_Importance": 0.46896299719810486,
+    "High_Risk_Importance": 0.36003223061561584
+  },
+  {
+    "Feature": "CA3_Marks",
+    "Global_Importance": 0.13930758833885193,
+    "High_Risk_Importance": 0.26672857999801636
+  },
+  {
+    "Feature": "CA1_Marks",
+    "Global_Importance": 0.1528904139995575,
+    "High_Risk_Importance": 0.2587437331676483
+  },
+  {
+    "Feature": "Engagement_Index",
+    "Global_Importance": 0.1495317667722702,
+    "High_Risk_Importance": 0.17296892404556274
+  },
+  {
+    "Feature": "Assignment_Submission_Rate",
+    "Global_Importance": 0.13881176710128784,
+    "High_Risk_Importance": 0.17201869189739227
+  },
+  {
+    "Feature": "Department_B.Tech Mechanical Engineering",
+    "Global_Importance": 0.03772573918104172,
+    "High_Risk_Importance": 0.05463749170303345
+  },
+  {
+    "Feature": "Department_B.Tech Biotechnology",
+    "Global_Importance": 0.022423183545470238,
+    "High_Risk_Importance": 0.04811207205057144
+  },
+  {
+    "Feature": "Department_B.Sc. (Hons) Agriculture",
+    "Global_Importance": 0.0241436455398798,
+    "High_Risk_Importance": 0.04754088073968887
+  },
+  {
+    "Feature": "CA2_Marks",
+    "Global_Importance": 0.0657413974404335,
+    "High_Risk_Importance": 0.04753384366631508
+  },
+  {
+    "Feature": "Department_B.Tech Automobile Engineering",
+    "Global_Importance": 0.019759057089686394,
+    "High_Risk_Importance": 0.04656016826629639
+  },
+  {
+    "Feature": "Participation_Score",
+    "Global_Importance": 0.05413934960961342,
+    "High_Risk_Importance": 0.042116548866033554
+  },
+  {
+    "Feature": "Department_B.Tech Mechatronics & Automation",
+    "Global_Importance": 0.021015463396906853,
+    "High_Risk_Importance": 0.04001767188310623
+  },
+  {
+    "Feature": "Semester",
+    "Global_Importance": 0.050660014152526855,
+    "High_Risk_Importance": 0.0306424330919981
+  },
+  {
+    "Feature": "CA_Trend",
+    "Global_Importance": 0.021015720441937447,
+    "High_Risk_Importance": 0.029308795928955078
+  },
+  {
+    "Feature": "Department_B.Tech CSE (AI & Data Science)",
+    "Global_Importance": 0.017951929941773415,
+    "High_Risk_Importance": 0.021864155307412148
+  },
+  {
+    "Feature": "Department_BBA (Financial Analytics)",
+    "Global_Importance": 0.009571862407028675,
+    "High_Risk_Importance": 0.012818303890526295
+  },
+  {
+    "Feature": "Department_B.Tech CSE (Cloud Computing)",
+    "Global_Importance": 0.011365961283445358,
+    "High_Risk_Importance": 0.011805226095020771
+  },
+  {
+    "Feature": "Department_B.Tech Robotics & AI",
+    "Global_Importance": 0.0070634931325912476,
+    "High_Risk_Importance": 0.011327535845339298
+  },
+  {
+    "Feature": "Department_B.Tech CSE (Cyber Security)",
+    "Global_Importance": 0.007899533957242966,
+    "High_Risk_Importance": 0.010548186488449574
+  },
+  {
+    "Feature": "Department_BBA (Digital Marketing)",
+    "Global_Importance": 0.008415003307163715,
+    "High_Risk_Importance": 0.007214988116174936
+  },
+  {
+    "Feature": "Department_B.Sc. Food Technology",
+    "Global_Importance": 0.005799164995551109,
+    "High_Risk_Importance": 0.006989883258938789
+  },
+  {
+    "Feature": "Department_BBA (General Management)",
+    "Global_Importance": 0.013883891515433788,
+    "High_Risk_Importance": 0.005970598664134741
+  },
+  {
+    "Feature": "Department_B.Tech CSE (Core)",
+    "Global_Importance": 0.01692032814025879,
+    "High_Risk_Importance": 0.005438355263322592
+  },
+  {
+    "Feature": "Attendance_Shortage_Flag",
+    "Global_Importance": 0.011072680354118347,
+    "High_Risk_Importance": 0.004539045970886946
+  },
+  {
+    "Feature": "Department_B.Sc. Microbiology",
+    "Global_Importance": 0.0017226808704435825,
+    "High_Risk_Importance": 0.0031102520879358053
+  },
+  {
+    "Feature": "Department_LL.M. (Corporate Law)",
+    "Global_Importance": 0.0017191243823617697,
+    "High_Risk_Importance": 0.0028266978915780783
+  },
+  {
+    "Feature": "Department_LL.B. (Core Law)",
+    "Global_Importance": 0.0027574002742767334,
+    "High_Risk_Importance": 0.0020637321285903454
+  },
+  {
+    "Feature": "Department_B.Tech CSE (Full Stack Web)",
+    "Global_Importance": 0.004344991408288479,
+    "High_Risk_Importance": 0.0017382983351126313
+  },
+  {
+    "Feature": "Department_B.A. LL.B. (Hons)",
+    "Global_Importance": 0.0012344899587333202,
+    "High_Risk_Importance": 0.0012946404749527574
+  },
+  {
+    "Feature": "Department_MBA (Integrated Business)",
+    "Global_Importance": 0.002775522181764245,
+    "High_Risk_Importance": 0.0008252384141087532
+  },
+  {
+    "Feature": "Department_BBA LL.B. (Hons)",
+    "Global_Importance": 0.00467798812314868,
+    "High_Risk_Importance": 0.0005900362157262862
+  },
+  {
+    "Feature": "Active_Backlogs",
+    "Global_Importance": 0.0,
+    "High_Risk_Importance": 0.0
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "before_smote": {
+    "Low": 1952,
+    "Medium": 669,
+    "High": 501
+  },
+  "after_smote": {
+    "Low": 1952,
+    "Medium": 1952,
+    "High": 1952
+  }
+}
